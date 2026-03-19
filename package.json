@@ -1,0 +1,19 @@
+{
+  "name": "@geowiki-net/geowiki-style-registry",
+  "version": "0.0.0",
+  "description": "Register styles and style directories, resolve style requests",
+  "main": "src/StyleRegistry.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/geowiki-net/geowiki-style-registry.git"
+  },
+  "author": "Stephan Bösch-Plepelits <skunk@xover.mud.at>",
+  "license": "GPL-3.0",
+  "bugs": {
+    "url": "https://github.com/geowiki-net/geowiki-style-registry/issues"
+  },
+  "homepage": "https://github.com/geowiki-net/geowiki-style-registry#readme"
+}
