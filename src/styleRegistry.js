@@ -1,6 +1,6 @@
-import StyleRegistry from './StyleRegistry'
+import StyleRegistry from './StyleRegistry.js'
 
-module.exports = {
+export default  {
   id: 'styleRegistry',
   requireModules: [],
   appInit (app) {

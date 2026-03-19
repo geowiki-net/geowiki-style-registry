@@ -63,4 +63,4 @@ class StyleRegistry extends EntityList {
   }
 }
 
-module.exports = StyleRegistry
+export default StyleRegistry
