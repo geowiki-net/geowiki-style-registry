@@ -2,7 +2,7 @@
   "name": "@geowiki-net/geowiki-style-registry",
   "version": "0.0.0",
   "description": "Register styles and style directories, resolve style requests",
-  "main": "src/StyleRegistry.js",
+  "main": "src/styleRegistry.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
