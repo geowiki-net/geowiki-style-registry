@@ -15,5 +15,8 @@
   "bugs": {
     "url": "https://github.com/geowiki-net/geowiki-style-registry/issues"
   },
-  "homepage": "https://github.com/geowiki-net/geowiki-style-registry#readme"
+  "homepage": "https://github.com/geowiki-net/geowiki-style-registry#readme",
+  "dependencies": {
+    "@geowiki-net/geowiki-lib-app": "github:geowiki-net/geowiki-lib-app"
+  }
 }
