@@ -50,7 +50,7 @@ class StyleRegistry extends EntityList {
   resolveItem (item, url) {
     return new Promise((resolve, reject) => {
       const promises = []
-      app.emit('style-get', item.url, promises)
+      this.app.emit('style-get', item.url, promises)
       Promise.any(promises)
         .then(body => {
           item.data = body
