@@ -1,4 +1,5 @@
 import EntityList from '@geowiki-net/geowiki-lib-app/src/EntityList.js'
+import moduleStyles from './moduleStyles.js'
 
 const defaultList = {}
 
@@ -34,6 +35,7 @@ class StyleRegistry extends EntityList {
     this.on('update', () => app.emit('styles-update'))
     this.on('list-entities', promises => app.emit('list-styles', promises))
     this.on('get-entitiy', (id, promises) => app.emit('get-style', id, promises))
+    moduleStyles(app)
 
     app.on('refresh', () => {
       this.list(true)
