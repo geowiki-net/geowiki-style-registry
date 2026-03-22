@@ -34,7 +34,7 @@ class StyleRegistry extends EntityList {
     super(app, app.config.styles, defaultList)
     this.on('update', () => app.emit('styles-update'))
     this.on('list-entities', promises => app.emit('list-styles', promises))
-    this.on('get-entitiy', (id, promises) => app.emit('get-style', id, promises))
+    this.on('get-entity', (id, promises) => app.emit('get-style', id, promises))
     moduleStyles(app)
 
     app.on('refresh', () => {
