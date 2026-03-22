@@ -2,7 +2,7 @@ let moduleStyles = null
 
 module.exports = function moduleStyles (app) {
   app.on('list-styles', promises => listModuleStyles(app, promises))
-  app.on('get-style', promises => getModuleStyle(app, id, promises))
+  app.on('get-style', (id, promises) => getModuleStyle(app, id, promises))
 }
 
 function listModuleStyles (app, promises) {
